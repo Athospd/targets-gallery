@@ -9,10 +9,6 @@ source: ""
 license: "MIT"   # Quarto shows it under "Reuse"
 ---
 
-::: {.pipeline-meta}
-**Packages:** {{< meta packages >}}
-:::
-
 ## What it does
 
 A starter pipeline in base R: it drops incomplete days from `airquality`, models ozone from temperature, wind and sunlight, and averages ozone by month.

@@ -10,10 +10,6 @@ source: ""
 license: "MIT"   # Quarto shows it under "Reuse"
 ---
 
-::: {.pipeline-meta}
-**Packages:** {{< meta packages >}}
-:::
-
 ## What it does
 
 A short paragraph: the question, the data, the outputs.
