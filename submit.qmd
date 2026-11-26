@@ -1,0 +1,22 @@
+---
+title: "Add a pipeline"
+---
+
+Each pipeline is a folder under `pipelines/`, made from `_template/`:
+
+```
+pipelines/<slug>/
+  index.qmd     # the post: front matter + short write-up
+  _targets.R    # the pipeline
+  R/            # its functions
+  _dag.md       # generated: the DAG, by scripts/build-dags.R
+  thumbnail.png # optional: the card image
+```
+
+1. Copy `_template/` to `pipelines/<slug>/` (a short kebab-case name).
+2. Put the pipeline's `_targets.R` and `R/` files in it.
+3. Fill in the front matter of `index.qmd`: title, description, author, date, categories, packages.
+4. Run `Rscript scripts/build-dags.R` to draw the DAG.
+5. Run `quarto preview` and check the card and the post.
+
+A pipeline must load: `targets::tar_validate()` passes in its folder. Keep data small or downloaded by a target, and never commit secrets.

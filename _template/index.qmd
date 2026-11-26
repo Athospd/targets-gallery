@@ -1,0 +1,45 @@
+---
+title: "Pipeline title"
+description: "One sentence: what goes in, what comes out."
+author: "Your name"
+date: "2026-01-01"
+categories: [modelling]
+image: thumbnail.png
+packages: [targets]
+source: ""
+license: "MIT"   # Quarto shows it under "Reuse"
+---
+
+::: {.pipeline-meta}
+**Packages:** {{< meta packages >}}
+:::
+
+## What it does
+
+A short paragraph: the question, the data, the outputs.
+
+## The DAG
+
+{{< include _dag.md >}}
+
+## The pipeline
+
+```{r}
+#| file: _targets.R
+#| eval: false
+```
+
+## Its functions
+
+```{r}
+#| file: !expr list.files("R", full.names = TRUE)
+#| eval: false
+```
+
+## Run it
+
+```r
+# In this folder:
+targets::tar_make()
+targets::tar_read(<a target>)
+```

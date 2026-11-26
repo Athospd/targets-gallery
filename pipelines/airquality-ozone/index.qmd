@@ -1,0 +1,44 @@
+---
+title: "Ozone in New York, 1973"
+description: "From the airquality dataset to a linear model of ozone and its monthly means."
+author: "targets gallery"
+date: "2026-11-26"
+categories: [modelling, beginner, base R]
+packages: [targets]
+source: ""
+license: "MIT"   # Quarto shows it under "Reuse"
+---
+
+::: {.pipeline-meta}
+**Packages:** {{< meta packages >}}
+:::
+
+## What it does
+
+A starter pipeline in base R: it drops incomplete days from `airquality`, models ozone from temperature, wind and sunlight, and averages ozone by month.
+
+## The DAG
+
+{{< include _dag.md >}}
+
+## The pipeline
+
+```{r}
+#| file: _targets.R
+#| eval: false
+```
+
+## Its functions
+
+```{r}
+#| file: !expr list.files("R", full.names = TRUE)
+#| eval: false
+```
+
+## Run it
+
+```r
+# In this folder:
+targets::tar_make()
+targets::tar_read(coefs)
+```

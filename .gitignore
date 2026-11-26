@@ -1,0 +1,8 @@
+/.quarto/
+/_site/
+/_freeze/
+_targets/
+.Rhistory
+.Rproj.user/
+
+**/*.quarto_ipynb

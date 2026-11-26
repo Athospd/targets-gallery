@@ -1,0 +1,16 @@
+---
+title: "targets gallery"
+subtitle: "Ready-made {targets} pipelines to browse, read and reuse"
+toc: false
+listing:
+  contents: "pipelines/*/index.qmd"
+  type: grid
+  grid-columns: 3
+  sort: "date desc"
+  sort-ui: [date, title]
+  filter-ui: true
+  categories: true
+  fields: [image, title, description, categories, author, date]
+  page-size: 12
+  image-placeholder: placeholder.svg
+---

@@ -1,0 +1,31 @@
+project:
+  type: website
+  resources: [placeholder.svg]
+  render:
+    - "*.qmd"
+    - "pipelines/*/index.qmd"
+
+website:
+  title: "targets gallery"
+  description: "Ready-made {targets} pipelines to browse, read and reuse."
+  navbar:
+    left:
+      - href: index.qmd
+        text: Pipelines
+      - href: submit.qmd
+        text: Add a pipeline
+  page-footer:
+    center: "Pipelines belong to their authors. Built with Quarto and {targets}."
+
+format:
+  html:
+    theme:
+      light: cosmo
+      dark: darkly
+    css: styles.css
+    toc: true
+    code-copy: true
+    code-overflow: wrap
+
+execute:
+  freeze: auto

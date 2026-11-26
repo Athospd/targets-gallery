@@ -1,0 +1,8 @@
+/* Cards of the same height, the description clamped to three lines. */
+.quarto-grid-item .listing-description {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.pipeline-meta { font-size: 0.9rem; opacity: 0.85; }
